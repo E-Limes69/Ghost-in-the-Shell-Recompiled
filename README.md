@@ -137,8 +137,6 @@ rather than asking for a disc.
   try VSync **Adaptive**.
 - **Faint dark diagonal lines on some GPS / radar screens:** a known side effect of drawing above Native
   resolution (see below). Native resolution removes them.
-- **The old blue "PLAYSTATION" launcher appears:** only start the game through `Ghost in the Shell Launcher.bat`.
-  The launcher keeps the old one switched off, and "Return to launcher" in the F1 menu comes back to it.
 
 ---
 
